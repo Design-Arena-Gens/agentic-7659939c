@@ -1,0 +1,180 @@
+:root {
+  color-scheme: light;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #f7f7f9;
+  color: #111827;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top right, #e0f2fe, transparent 45%), #f7f7f9;
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.hero .clue-id {
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-size: 0.75rem;
+  color: #2563eb;
+  margin-bottom: 0.75rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 3.5vw, 3rem);
+  margin: 0 0 0.75rem;
+  line-height: 1.05;
+}
+
+.hero .tagline {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #4b5563;
+}
+
+.panel {
+  background: white;
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 25px 50px -12px rgba(37, 99, 235, 0.15);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.panel h2 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.5rem;
+}
+
+.panel p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.rcw-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 0;
+}
+
+.rcw-card {
+  padding: 1.2rem;
+  border-radius: 1rem;
+  background: #f9fafb;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  display: grid;
+  gap: 0.35rem;
+}
+
+.rcw-card dt {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.75rem;
+  color: #1d4ed8;
+}
+
+.rcw-card dd {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.rcw-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.steps {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.step-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.step-index {
+  background: #2563eb;
+  color: white;
+  width: 2.7rem;
+  height: 2.7rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-weight: 600;
+  font-size: 1.1rem;
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.35);
+}
+
+.step-card h3 {
+  margin: 0 0 0.35rem;
+}
+
+.step-card p {
+  margin: 0;
+}
+
+.answer {
+  text-align: center;
+  background: linear-gradient(135deg, #1d4ed8, #1e3a8a);
+  color: white;
+  border: none;
+}
+
+.answer h2 {
+  font-size: 2rem;
+}
+
+.answer-word {
+  margin: 0.5rem 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: 0.35em;
+}
+
+.answer-summary {
+  margin: 0 auto;
+  max-width: 560px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding-top: 3rem;
+  }
+
+  .panel {
+    padding: 1.5rem;
+  }
+
+  .step-card {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+
+  .step-index {
+    margin-bottom: 0.5rem;
+    justify-self: start;
+  }
+}
